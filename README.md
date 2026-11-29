@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
