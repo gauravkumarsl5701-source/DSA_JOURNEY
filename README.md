@@ -79,4 +79,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0190-reverse-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
