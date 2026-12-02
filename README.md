@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0002-add-two-numbers) |
+| [0263-ugly-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0263-ugly-number) |
 | [3360-stone-removal-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
