@@ -63,11 +63,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
