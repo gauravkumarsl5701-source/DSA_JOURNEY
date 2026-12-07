@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0002-add-two-numbers) |
 | [0263-ugly-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
 | [3360-stone-removal-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -103,4 +104,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0290-word-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0290-word-pattern) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
