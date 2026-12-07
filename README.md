@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Sliding Window
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [0290-word-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0290-word-pattern) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
@@ -124,4 +126,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
