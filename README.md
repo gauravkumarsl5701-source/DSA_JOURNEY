@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
+| [0205-isomorphic-strings](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0290-word-pattern) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0290-word-pattern) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 ## Brainteaser
