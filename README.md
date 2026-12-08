@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [2256-minimum-average-difference](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2256-minimum-average-difference) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
 ## String
 |  |
