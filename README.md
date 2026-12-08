@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2256-minimum-average-difference](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2256-minimum-average-difference) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 ## Interactive
 |  |
 | ------- |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 | [0876-middle-of-the-linked-list](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0190-reverse-bits) |
+| [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -134,4 +138,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
