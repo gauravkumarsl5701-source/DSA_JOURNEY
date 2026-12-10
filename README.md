@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0290-word-pattern) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0290-word-pattern) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 ## Brainteaser
@@ -146,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
