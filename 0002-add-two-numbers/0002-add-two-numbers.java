@@ -28,7 +28,7 @@ class Solution {
             ListNode newNode=new ListNode(sum % 10);
             carry=sum/10;
             temp3.next=newNode;
-            temp3 = temp3.next;
+            temp3=temp3.next;
         }
         return dummy.next;
     }
