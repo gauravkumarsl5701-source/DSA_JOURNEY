@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0050-powx-n) |
 | [0172-factorial-trailing-zeroes](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0206-reverse-linked-list) |
 ## Binary Search
 |  |
