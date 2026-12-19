@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2256-minimum-average-difference](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2256-minimum-average-difference) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0344-reverse-string) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
