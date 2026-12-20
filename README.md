@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2256-minimum-average-difference) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3364-minimum-positive-sum-subarray) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -181,4 +183,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1757-recyclable-and-low-fat-products) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
