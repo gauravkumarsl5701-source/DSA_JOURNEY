@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0020-valid-parentheses) |
+| [0144-binary-tree-preorder-traversal](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -190,9 +191,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 | [2236-root-equals-sum-of-children](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2236-root-equals-sum-of-children) |
 ## Binary Tree
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 | [2236-root-equals-sum-of-children](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2236-root-equals-sum-of-children) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
