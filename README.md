@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0066-plus-one) |
 | [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0066-plus-one) |
 | [0172-factorial-trailing-zeroes](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0292-nim-game) |
