@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0066-plus-one) |
+| [0152-maximum-product-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0152-maximum-product-subarray) |
 | [0287-find-the-duplicate-number](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0287-find-the-duplicate-number) |
 | [0890-find-and-replace-pattern](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0890-find-and-replace-pattern) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/0152-maximum-product-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravkumarsl5701-source/DSA_JOURNEY/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Pigeonhole Principle
 |  |
